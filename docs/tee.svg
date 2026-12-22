@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1166mm" height="1121.4mm" viewBox="-283 -711.4 1166 1121.4" data-opf-version="0.5.0">
+  <title>TEE</title>
+  <defs><marker id="opf-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1a1f2b"/></marker></defs>
+  <rect x="-283" y="-711.4" width="1166" height="1121.4" fill="white"/>
+  <g id="piece-FRONT" inkscape:label="FRONT" inkscape:groupmode="layer" data-piece="FRONT">
+    <title>FRONT</title>
+    <g inkscape:label="FRONT outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="FRONT-M" class="outline size-M" d="M -260 0 L 260 0 L 255 -440 L 246.52 -444.93 L 238.61 -453.43 L 231.28 -465.06 L 224.56 -479.41 L 218.45 -496.03 L 213 -514.5 L 208.21 -534.39 L 204.11 -555.26 L 200.72 -576.69 L 198.06 -598.24 L 196.14 -619.49 L 195 -640 L 85 -668 L 82.66 -655.09 L 79.19 -642.92 L 74.67 -631.53 L 69.19 -621 L 62.81 -611.39 L 55.63 -602.75 L 47.71 -595.16 L 39.15 -588.67 L 30.02 -583.34 L 20.39 -579.25 L 10.36 -576.45 L 0 -575 L -10.36 -576.45 L -20.39 -579.25 L -30.02 -583.34 L -39.15 -588.67 L -47.71 -595.16 L -55.62 -602.75 L -62.81 -611.39 L -69.19 -621 L -74.67 -631.53 L -79.19 -642.92 L -82.66 -655.09 L -85 -668 L -195 -640 L -196.14 -619.49 L -198.06 -598.24 L -200.72 -576.69 L -204.11 -555.26 L -208.21 -534.39 L -213 -514.5 L -218.45 -496.03 L -224.56 -479.41 L -231.28 -465.06 L -238.61 -453.43 L -246.52 -444.93 L -255 -440 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path id="FRONT-S" class="outline size-S" d="M -247 0 L 247 0 L 242.25 -418 L 234.2 -422.68 L 226.68 -430.75 L 219.72 -441.81 L 213.33 -455.44 L 207.53 -471.23 L 202.35 -488.77 L 197.8 -507.67 L 193.91 -527.5 L 190.68 -547.85 L 188.15 -568.33 L 186.34 -588.51 L 185.25 -608 L 80.75 -634.6 L 78.53 -622.34 L 75.23 -610.77 L 70.94 -599.95 L 65.73 -589.95 L 59.67 -580.82 L 52.84 -572.61 L 45.33 -565.4 L 37.19 -559.23 L 28.51 -554.18 L 19.37 -550.29 L 9.84 -547.63 L 0 -546.25 L -9.84 -547.63 L -19.37 -550.29 L -28.51 -554.18 L -37.19 -559.23 L -45.33 -565.4 L -52.84 -572.61 L -59.67 -580.82 L -65.73 -589.95 L -70.94 -599.95 L -75.23 -610.77 L -78.53 -622.34 L -80.75 -634.6 L -185.25 -608 L -186.34 -588.51 L -188.15 -568.33 L -190.68 -547.85 L -193.91 -527.5 L -197.8 -507.67 L -202.35 -488.77 L -207.53 -471.23 L -213.33 -455.44 L -219.72 -441.81 L -226.68 -430.75 L -234.2 -422.68 L -242.25 -418 Z" fill="none" stroke="hsl(20 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+      <path id="FRONT-L" class="outline size-L" d="M -273 0 L 273 0 L 267.75 -462 L 258.85 -467.17 L 250.54 -476.1 L 242.85 -488.32 L 235.78 -503.38 L 229.38 -520.83 L 223.65 -540.22 L 218.62 -561.11 L 214.32 -583.02 L 210.75 -605.52 L 207.96 -628.15 L 205.95 -650.46 L 204.75 -672 L 89.25 -701.4 L 86.79 -687.85 L 83.15 -675.06 L 78.41 -663.11 L 72.64 -652.05 L 65.95 -641.95 L 58.41 -632.89 L 50.1 -624.91 L 41.11 -618.1 L 31.52 -612.51 L 21.41 -608.21 L 10.88 -605.27 L 0 -603.75 L -10.88 -605.27 L -21.41 -608.21 L -31.52 -612.51 L -41.11 -618.1 L -50.1 -624.91 L -58.41 -632.89 L -65.95 -641.95 L -72.64 -652.05 L -78.41 -663.11 L -83.15 -675.06 L -86.79 -687.85 L -89.25 -701.4 L -204.75 -672 L -205.95 -650.46 L -207.96 -628.15 L -210.75 -605.52 L -214.32 -583.02 L -218.62 -561.11 L -223.65 -540.22 L -229.38 -520.83 L -235.78 -503.38 L -242.85 -488.32 L -250.54 -476.1 L -258.85 -467.17 L -267.75 -462 Z" fill="none" stroke="hsl(220 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="FRONT grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-S" d="M 0 -57 L 0 -494" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-M" d="M 0 -60 L 0 -520" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-L" d="M 0 -63 L 0 -546" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="FRONT notches" inkscape:groupmode="layer" data-layer="notches">
+      <path class="notch notch-v-slit size-S" d="M 242.25 -418 L 237.25 -417.85" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-S" d="M -242.25 -418 L -237.25 -417.85" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-S" d="M 185.25 -608 L 183.25 -603.42" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-S" d="M -185.25 -608 L -183.25 -603.42" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 255 -440 L 250 -439.85" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M -255 -440 L -250 -439.85" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 195 -640 L 193 -635.42" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M -195 -640 L -193 -635.42" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M 267.75 -462 L 262.75 -461.85" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M -267.75 -462 L -262.75 -461.85" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M 204.75 -672 L 202.75 -667.42" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M -204.75 -672 L -202.75 -667.42" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="FRONT label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="0" y="-301.91" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="0" dy="0" font-weight="600">FRONT</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="piece-BACK" inkscape:label="BACK" inkscape:groupmode="layer" data-piece="BACK">
+    <title>BACK</title>
+    <g inkscape:label="BACK outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="BACK-M" class="outline size-M" d="M 340 0 L 860 0 L 855 -440 L 847.92 -446.07 L 841.18 -455.51 L 834.8 -467.87 L 828.78 -482.74 L 823.13 -499.68 L 817.88 -518.25 L 813.01 -538.03 L 808.56 -558.59 L 804.52 -579.5 L 800.9 -600.32 L 797.73 -620.63 L 795 -640 L 685 -668 L 683.14 -664.88 L 680.09 -662 L 675.94 -659.39 L 670.74 -657.04 L 664.57 -654.95 L 657.5 -653.12 L 649.59 -651.57 L 640.93 -650.3 L 631.56 -649.3 L 621.57 -648.58 L 611.03 -648.15 L 600 -648 L 588.97 -648.15 L 578.43 -648.58 L 568.44 -649.3 L 559.07 -650.3 L 550.41 -651.57 L 542.5 -653.12 L 535.43 -654.95 L 529.26 -657.04 L 524.06 -659.39 L 519.91 -662 L 516.86 -664.88 L 515 -668 L 405 -640 L 402.27 -620.63 L 399.1 -600.32 L 395.48 -579.5 L 391.44 -558.59 L 386.99 -538.03 L 382.13 -518.25 L 376.87 -499.68 L 371.22 -482.74 L 365.2 -467.87 L 358.82 -455.51 L 352.08 -446.07 L 345 -440 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path id="BACK-S" class="outline size-S" d="M 353 0 L 847 0 L 842.25 -418 L 835.52 -423.77 L 829.12 -432.73 L 823.06 -444.48 L 817.34 -458.6 L 811.98 -474.69 L 806.98 -492.34 L 802.36 -511.13 L 798.13 -530.66 L 794.29 -550.52 L 790.86 -570.31 L 787.84 -589.6 L 785.25 -608 L 680.75 -634.6 L 678.98 -631.63 L 676.09 -628.9 L 672.14 -626.42 L 667.2 -624.19 L 661.34 -622.2 L 654.63 -620.47 L 647.12 -618.99 L 638.88 -617.78 L 629.98 -616.83 L 620.5 -616.15 L 610.48 -615.74 L 600 -615.6 L 589.52 -615.74 L 579.5 -616.15 L 570.02 -616.83 L 561.12 -617.78 L 552.88 -618.99 L 545.38 -620.47 L 538.66 -622.2 L 532.8 -624.19 L 527.86 -626.42 L 523.91 -628.9 L 521.02 -631.63 L 519.25 -634.6 L 414.75 -608 L 412.16 -589.6 L 409.14 -570.31 L 405.71 -550.52 L 401.87 -530.66 L 397.64 -511.13 L 393.02 -492.34 L 388.02 -474.69 L 382.66 -458.6 L 376.94 -444.48 L 370.88 -432.73 L 364.48 -423.77 L 357.75 -418 Z" fill="none" stroke="hsl(20 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+      <path id="BACK-L" class="outline size-L" d="M 327 0 L 873 0 L 867.75 -462 L 860.31 -468.38 L 853.24 -478.28 L 846.54 -491.27 L 840.22 -506.88 L 834.29 -524.66 L 828.77 -544.16 L 823.66 -564.93 L 818.98 -586.52 L 814.74 -608.47 L 810.95 -630.34 L 807.61 -651.67 L 804.75 -672 L 689.25 -701.4 L 687.29 -698.12 L 684.1 -695.1 L 679.73 -692.36 L 674.28 -689.89 L 667.8 -687.69 L 660.38 -685.78 L 652.07 -684.15 L 642.97 -682.81 L 633.14 -681.76 L 622.65 -681.01 L 611.58 -680.55 L 600 -680.4 L 588.42 -680.55 L 577.35 -681.01 L 566.86 -681.76 L 557.03 -682.81 L 547.93 -684.15 L 539.63 -685.78 L 532.2 -687.69 L 525.72 -689.89 L 520.27 -692.36 L 515.9 -695.1 L 512.71 -698.12 L 510.75 -701.4 L 395.25 -672 L 392.39 -651.67 L 389.05 -630.34 L 385.26 -608.47 L 381.02 -586.52 L 376.34 -564.93 L 371.23 -544.16 L 365.71 -524.66 L 359.78 -506.88 L 353.46 -491.27 L 346.76 -478.28 L 339.69 -468.38 L 332.25 -462 Z" fill="none" stroke="hsl(220 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="BACK grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-S" d="M 600 -57 L 600 -532" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-M" d="M 600 -60 L 600 -560" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-L" d="M 600 -63 L 600 -588" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="BACK notches" inkscape:groupmode="layer" data-layer="notches">
+      <path class="notch notch-v-slit size-S" d="M 842.25 -418 L 837.25 -417.86" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-S" d="M 357.75 -418 L 362.75 -417.86" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-S" d="M 785.25 -608 L 783.31 -603.39" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-S" d="M 414.75 -608 L 416.69 -603.39" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 855 -440 L 850 -439.86" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 345 -440 L 350 -439.86" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 795 -640 L 793.06 -635.39" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 405 -640 L 406.94 -635.39" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M 867.75 -462 L 862.75 -461.86" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M 332.25 -462 L 337.25 -461.86" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M 804.75 -672 L 802.81 -667.39" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M 395.25 -672 L 397.19 -667.39" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="BACK label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="600" y="-312.18" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="600" dy="0" font-weight="600">BACK</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="piece-LEFT-SLEEVE" inkscape:label="LEFT SLEEVE" inkscape:groupmode="layer" data-piece="LEFT SLEEVE">
+    <title>LEFT SLEEVE</title>
+    <g inkscape:label="LEFT SLEEVE outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="LEFT-SLEEVE-M" class="outline size-M" d="M -160 300 L 160 300 L 190 215 L 177.76 209.48 L 165.86 200.87 L 153.98 189.81 L 141.85 176.96 L 129.16 162.97 L 115.63 148.5 L 100.94 134.19 L 84.81 120.7 L 66.95 108.69 L 47.06 98.8 L 24.84 91.68 L 0 88 L -24.84 91.68 L -47.06 98.8 L -66.95 108.69 L -84.81 120.7 L -100.94 134.19 L -115.62 148.5 L -129.16 162.97 L -141.85 176.96 L -153.98 189.81 L -165.86 200.87 L -177.76 209.48 L -190 215 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path id="LEFT-SLEEVE-S" class="outline size-S" d="M -152 300 L 152 300 L 180.5 219.25 L 168.88 214.01 L 157.56 205.83 L 146.29 195.32 L 134.76 183.11 L 122.71 169.83 L 109.84 156.07 L 95.89 142.48 L 80.57 129.67 L 63.61 118.25 L 44.71 108.86 L 23.6 102.1 L 0 98.6 L -23.6 102.1 L -44.71 108.86 L -63.61 118.25 L -80.57 129.67 L -95.89 142.48 L -109.84 156.07 L -122.71 169.83 L -134.76 183.11 L -146.29 195.32 L -157.56 205.83 L -168.88 214.01 L -180.5 219.25 Z" fill="none" stroke="hsl(20 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+      <path id="LEFT-SLEEVE-L" class="outline size-L" d="M -168 300 L 168 300 L 199.5 210.75 L 186.65 204.96 L 174.15 195.91 L 161.68 184.3 L 148.94 170.81 L 135.62 156.12 L 121.41 140.93 L 105.99 125.9 L 89.06 111.74 L 70.3 99.12 L 49.41 88.74 L 26.08 81.27 L 0 77.4 L -26.08 81.27 L -49.41 88.74 L -70.3 99.12 L -89.06 111.74 L -105.99 125.9 L -121.41 140.93 L -135.62 156.12 L -148.94 170.81 L -161.68 184.3 L -174.15 195.91 L -186.65 204.96 L -199.5 210.75 Z" fill="none" stroke="hsl(220 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="LEFT SLEEVE grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-S" d="M 0 276.25 L 0 129" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-M" d="M 0 275 L 0 120" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-L" d="M 0 273.75 L 0 111" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="LEFT SLEEVE notches" inkscape:groupmode="layer" data-layer="notches">
+      <path class="notch notch-v-slit size-S" d="M 0 98.6 L 0 103.6" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-S" d="M 180.5 219.25 L 175.59 218.29" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-S" d="M -180.5 219.25 L -175.59 218.29" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 0 88 L 0 93" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 190 215 L 185.09 214.04" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M -190 215 L -185.09 214.04" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M 0 77.4 L 0 82.4" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M 199.5 210.75 L 194.59 209.79" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M -199.5 210.75 L -194.59 209.79" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="LEFT SLEEVE label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="0" y="211.55" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="0" dy="0" font-weight="600">LEFT SLEEVE</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="piece-RIGHT-SLEEVE" inkscape:label="RIGHT SLEEVE" inkscape:groupmode="layer" data-piece="RIGHT SLEEVE">
+    <title>RIGHT SLEEVE</title>
+    <g inkscape:label="RIGHT SLEEVE outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="RIGHT-SLEEVE-M" class="outline size-M" d="M 440 300 L 760 300 L 790 215 L 777.76 209.48 L 765.86 200.87 L 753.98 189.81 L 741.85 176.96 L 729.16 162.97 L 715.63 148.5 L 700.94 134.19 L 684.81 120.7 L 666.95 108.69 L 647.06 98.8 L 624.84 91.68 L 600 88 L 575.16 91.68 L 552.94 98.8 L 533.05 108.69 L 515.19 120.7 L 499.06 134.19 L 484.38 148.5 L 470.84 162.97 L 458.15 176.96 L 446.02 189.81 L 434.14 200.87 L 422.24 209.48 L 410 215 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path id="RIGHT-SLEEVE-S" class="outline size-S" d="M 448 300 L 752 300 L 780.5 219.25 L 768.88 214.01 L 757.56 205.83 L 746.29 195.32 L 734.76 183.11 L 722.71 169.83 L 709.84 156.07 L 695.89 142.48 L 680.57 129.67 L 663.61 118.25 L 644.71 108.86 L 623.6 102.1 L 600 98.6 L 576.4 102.1 L 555.29 108.86 L 536.39 118.25 L 519.43 129.67 L 504.11 142.48 L 490.16 156.07 L 477.29 169.83 L 465.24 183.11 L 453.71 195.32 L 442.44 205.83 L 431.12 214.01 L 419.5 219.25 Z" fill="none" stroke="hsl(20 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+      <path id="RIGHT-SLEEVE-L" class="outline size-L" d="M 432 300 L 768 300 L 799.5 210.75 L 786.65 204.96 L 774.15 195.91 L 761.68 184.3 L 748.94 170.81 L 735.62 156.12 L 721.41 140.93 L 705.99 125.9 L 689.06 111.74 L 670.3 99.12 L 649.41 88.74 L 626.08 81.27 L 600 77.4 L 573.92 81.27 L 550.59 88.74 L 529.7 99.12 L 510.94 111.74 L 494.01 125.9 L 478.59 140.93 L 464.38 156.12 L 451.06 170.81 L 438.32 184.3 L 425.85 195.91 L 413.35 204.96 L 400.5 210.75 Z" fill="none" stroke="hsl(220 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="RIGHT SLEEVE grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-S" d="M 600 276.25 L 600 129" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-M" d="M 600 275 L 600 120" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-L" d="M 600 273.75 L 600 111" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="RIGHT SLEEVE notches" inkscape:groupmode="layer" data-layer="notches">
+      <path class="notch notch-v-slit size-S" d="M 600 98.6 L 600 103.6" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-S" d="M 780.5 219.25 L 775.59 218.29" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-S" d="M 419.5 219.25 L 424.41 218.29" stroke="hsl(20 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 600 88 L 600 93" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 790 215 L 785.09 214.04" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-M" d="M 410 215 L 414.91 214.04" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M 600 77.4 L 600 82.4" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M 799.5 210.75 L 794.59 209.79" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+      <path class="notch notch-v-slit size-L" d="M 400.5 210.75 L 405.41 209.79" stroke="hsl(220 65% 45%)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="RIGHT SLEEVE label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="600" y="211.55" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="600" dy="0" font-weight="600">RIGHT SLEEVE</tspan>
+      </text>
+    </g>
+  </g>
+  <g id="piece-NECKBAND" inkscape:label="NECKBAND" inkscape:groupmode="layer" data-piece="NECKBAND">
+    <title>NECKBAND</title>
+    <g inkscape:label="NECKBAND outlines" inkscape:groupmode="layer" data-layer="boundaries">
+      <path id="NECKBAND-M" class="outline size-M" d="M 95 400 L 505 400 L 505 355 L 95 355 Z" fill="#ddd" stroke="#1a1f2b" vector-effect="non-scaling-stroke"/>
+      <path id="NECKBAND-S" class="outline size-S" d="M 105.25 400 L 494.75 400 L 494.75 357.25 L 105.25 357.25 Z" fill="none" stroke="hsl(20 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+      <path id="NECKBAND-L" class="outline size-L" d="M 84.75 400 L 515.25 400 L 515.25 352.75 L 84.75 352.75 Z" fill="none" stroke="hsl(220 65% 45%)" stroke-dasharray="6 3" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="NECKBAND grainLine" inkscape:groupmode="layer" data-layer="grainLine">
+      <path class="grainLine size-S" d="M 148 379.1 L 452 379.1" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-M" d="M 140 378 L 460 378" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+      <path class="grainLine size-L" d="M 132 376.9 L 468 376.9" fill="none" stroke="#1a1f2b" marker-start="url(#opf-arrow)" marker-end="url(#opf-arrow)" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g inkscape:label="NECKBAND label" inkscape:groupmode="layer" data-layer="labels">
+      <text class="label" x="300" y="377.5" font-family="sans-serif" font-size="15" text-anchor="middle" fill="#1a1f2b" stroke="#ddd" stroke-width="4.5" stroke-linejoin="round" paint-order="stroke">
+        <tspan x="300" dy="0" font-weight="600">NECKBAND</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

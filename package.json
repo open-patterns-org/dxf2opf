@@ -1,0 +1,62 @@
+{
+  "name": "@open-patterns/dxf2opf",
+  "version": "0.5.0",
+  "description": "Convert ASTM D6673 / AAMA-292 DXF garment patterns to the Open Pattern Format (OPF)",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "dxf2opf": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && vitest run",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\" \"scripts/**/*.mjs\"",
+    "prepublishOnly": "npm run typecheck && npm test",
+    "docs": "npm run build && node scripts/make-tee.mjs && node dist/cli.js test/fixtures/tee.dxf -o out/tee.opf.json && opf2svg out/tee.opf.json --hide turnPoints,curvePoints --background white -o docs/tee.svg"
+  },
+  "keywords": [
+    "opf",
+    "open-pattern-format",
+    "dxf",
+    "astm",
+    "aama",
+    "sewing-pattern",
+    "garment",
+    "pattern-making"
+  ],
+  "author": "Kristian Sons",
+  "license": "Apache-2.0",
+  "homepage": "https://open-patterns.org/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-patterns-org/dxf2opf.git"
+  },
+  "bugs": "https://github.com/open-patterns-org/dxf2opf/issues",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@open-patterns/opf": "^0.5.0"
+  },
+  "devDependencies": {
+    "@open-patterns/opf2svg": "^0.5.0",
+    "@types/node": "^25.9.13",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}

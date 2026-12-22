@@ -1,0 +1,2011 @@
+{
+  "version": "0.5.0",
+  "asset": {
+    "authoringTool": "opf2svg example generator",
+    "authoringToolVersion": "1",
+    "authoringVendor": "Open Patterns",
+    "creationDate": "2026-12-22",
+    "creationTime": "12:00:00",
+    "unit": "mm"
+  },
+  "style": {
+    "name": "Crew-neck T-shirt",
+    "baseSize": "M"
+  },
+  "sizes": [
+    "S",
+    "M",
+    "L"
+  ],
+  "taxonomy": "0.1.0",
+  "garments": [
+    {
+      "id": "tee",
+      "name": "Crew-neck T-shirt",
+      "classification": {
+        "category": "top",
+        "attributes": {
+          "gender": "unisex",
+          "fit": "regular",
+          "sleeveLength": "short",
+          "sleeveConstruction": "set-in",
+          "neckline": "crew",
+          "opening": "pullover"
+        },
+        "source": "authored"
+      }
+    }
+  ],
+  "pieces": [
+    {
+      "id": "front",
+      "name": "FRONT",
+      "garment": "tee",
+      "classification": {
+        "group": "body",
+        "role": "panel",
+        "attributes": {
+          "position": "front",
+          "region": "torso",
+          "layer": "shell",
+          "fabric": "knit"
+        },
+        "source": "authored"
+      },
+      "sizes": {
+        "S": {
+          "vertices": [
+            -247,
+            0,
+            247,
+            0,
+            242.25,
+            418,
+            185.25,
+            608,
+            80.75,
+            634.6,
+            0,
+            546.25,
+            -80.75,
+            634.6,
+            -185.25,
+            608,
+            -242.25,
+            418,
+            209,
+            429.4,
+            188.1,
+            532,
+            74.1,
+            584.25,
+            39.9,
+            549.1,
+            -39.9,
+            549.1,
+            -74.1,
+            584.25,
+            -188.1,
+            532,
+            -209,
+            429.4,
+            0,
+            57,
+            0,
+            494
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 9,
+                "c2": 10,
+                "to": 3
+              },
+              {
+                "type": "lines",
+                "to": [
+                  4
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 11,
+                "c2": 12,
+                "to": 5
+              },
+              {
+                "type": "cubic",
+                "c1": 13,
+                "c2": 14,
+                "to": 6
+              },
+              {
+                "type": "lines",
+                "to": [
+                  7
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 15,
+                "c2": 16,
+                "to": 8
+              },
+              {
+                "type": "lines",
+                "to": [
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 17,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  18
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [
+            {
+              "vertex": 2,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 8,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 3,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 7,
+              "type": "v-slit"
+            }
+          ],
+          "annotations": []
+        },
+        "M": {
+          "vertices": [
+            -260,
+            0,
+            260,
+            0,
+            255,
+            440,
+            195,
+            640,
+            85,
+            668,
+            0,
+            575,
+            -85,
+            668,
+            -195,
+            640,
+            -255,
+            440,
+            220,
+            452,
+            198,
+            560,
+            78,
+            615,
+            42,
+            578,
+            -42,
+            578,
+            -78,
+            615,
+            -198,
+            560,
+            -220,
+            452,
+            0,
+            60,
+            0,
+            520
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 9,
+                "c2": 10,
+                "to": 3
+              },
+              {
+                "type": "lines",
+                "to": [
+                  4
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 11,
+                "c2": 12,
+                "to": 5
+              },
+              {
+                "type": "cubic",
+                "c1": 13,
+                "c2": 14,
+                "to": 6
+              },
+              {
+                "type": "lines",
+                "to": [
+                  7
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 15,
+                "c2": 16,
+                "to": 8
+              },
+              {
+                "type": "lines",
+                "to": [
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 17,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  18
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [
+            {
+              "vertex": 2,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 8,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 3,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 7,
+              "type": "v-slit"
+            }
+          ],
+          "annotations": []
+        },
+        "L": {
+          "vertices": [
+            -273,
+            0,
+            273,
+            0,
+            267.75,
+            462,
+            204.75,
+            672,
+            89.25,
+            701.4,
+            0,
+            603.75,
+            -89.25,
+            701.4,
+            -204.75,
+            672,
+            -267.75,
+            462,
+            231,
+            474.6,
+            207.9,
+            588,
+            81.9,
+            645.75,
+            44.1,
+            606.9,
+            -44.1,
+            606.9,
+            -81.9,
+            645.75,
+            -207.9,
+            588,
+            -231,
+            474.6,
+            0,
+            63,
+            0,
+            546
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 9,
+                "c2": 10,
+                "to": 3
+              },
+              {
+                "type": "lines",
+                "to": [
+                  4
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 11,
+                "c2": 12,
+                "to": 5
+              },
+              {
+                "type": "cubic",
+                "c1": 13,
+                "c2": 14,
+                "to": 6
+              },
+              {
+                "type": "lines",
+                "to": [
+                  7
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 15,
+                "c2": 16,
+                "to": 8
+              },
+              {
+                "type": "lines",
+                "to": [
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 17,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  18
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [
+            {
+              "vertex": 2,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 8,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 3,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 7,
+              "type": "v-slit"
+            }
+          ],
+          "annotations": []
+        }
+      }
+    },
+    {
+      "id": "back",
+      "name": "BACK",
+      "garment": "tee",
+      "classification": {
+        "group": "body",
+        "role": "panel",
+        "attributes": {
+          "position": "back",
+          "region": "torso",
+          "layer": "shell",
+          "fabric": "knit"
+        },
+        "source": "authored"
+      },
+      "sizes": {
+        "S": {
+          "vertices": [
+            353,
+            0,
+            847,
+            0,
+            842.25,
+            418,
+            785.25,
+            608,
+            680.75,
+            634.6,
+            600,
+            615.6,
+            519.25,
+            634.6,
+            414.75,
+            608,
+            357.75,
+            418,
+            814.7,
+            434.15,
+            794.75,
+            536.75,
+            676,
+            622.25,
+            642.75,
+            615.6,
+            557.25,
+            615.6,
+            524,
+            622.25,
+            405.25,
+            536.75,
+            385.3,
+            434.15,
+            600,
+            57,
+            600,
+            532
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 9,
+                "c2": 10,
+                "to": 3
+              },
+              {
+                "type": "lines",
+                "to": [
+                  4
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 11,
+                "c2": 12,
+                "to": 5
+              },
+              {
+                "type": "cubic",
+                "c1": 13,
+                "c2": 14,
+                "to": 6
+              },
+              {
+                "type": "lines",
+                "to": [
+                  7
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 15,
+                "c2": 16,
+                "to": 8
+              },
+              {
+                "type": "lines",
+                "to": [
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 17,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  18
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [
+            {
+              "vertex": 2,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 8,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 3,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 7,
+              "type": "v-slit"
+            }
+          ],
+          "annotations": []
+        },
+        "M": {
+          "vertices": [
+            340,
+            0,
+            860,
+            0,
+            855,
+            440,
+            795,
+            640,
+            685,
+            668,
+            600,
+            648,
+            515,
+            668,
+            405,
+            640,
+            345,
+            440,
+            826,
+            457,
+            805,
+            565,
+            680,
+            655,
+            645,
+            648,
+            555,
+            648,
+            520,
+            655,
+            395,
+            565,
+            374,
+            457,
+            600,
+            60,
+            600,
+            560
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 9,
+                "c2": 10,
+                "to": 3
+              },
+              {
+                "type": "lines",
+                "to": [
+                  4
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 11,
+                "c2": 12,
+                "to": 5
+              },
+              {
+                "type": "cubic",
+                "c1": 13,
+                "c2": 14,
+                "to": 6
+              },
+              {
+                "type": "lines",
+                "to": [
+                  7
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 15,
+                "c2": 16,
+                "to": 8
+              },
+              {
+                "type": "lines",
+                "to": [
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 17,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  18
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [
+            {
+              "vertex": 2,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 8,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 3,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 7,
+              "type": "v-slit"
+            }
+          ],
+          "annotations": []
+        },
+        "L": {
+          "vertices": [
+            327,
+            0,
+            873,
+            0,
+            867.75,
+            462,
+            804.75,
+            672,
+            689.25,
+            701.4,
+            600,
+            680.4,
+            510.75,
+            701.4,
+            395.25,
+            672,
+            332.25,
+            462,
+            837.3,
+            479.85,
+            815.25,
+            593.25,
+            684,
+            687.75,
+            647.25,
+            680.4,
+            552.75,
+            680.4,
+            516,
+            687.75,
+            384.75,
+            593.25,
+            362.7,
+            479.85,
+            600,
+            63,
+            600,
+            588
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 9,
+                "c2": 10,
+                "to": 3
+              },
+              {
+                "type": "lines",
+                "to": [
+                  4
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 11,
+                "c2": 12,
+                "to": 5
+              },
+              {
+                "type": "cubic",
+                "c1": 13,
+                "c2": 14,
+                "to": 6
+              },
+              {
+                "type": "lines",
+                "to": [
+                  7
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 15,
+                "c2": 16,
+                "to": 8
+              },
+              {
+                "type": "lines",
+                "to": [
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 17,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  18
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [
+            {
+              "vertex": 2,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 8,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 3,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 7,
+              "type": "v-slit"
+            }
+          ],
+          "annotations": []
+        }
+      }
+    },
+    {
+      "id": "sleeveL",
+      "name": "LEFT SLEEVE",
+      "garment": "tee",
+      "classification": {
+        "group": "sleeve",
+        "role": "sleeve",
+        "attributes": {
+          "side": "left",
+          "region": "arm",
+          "layer": "shell",
+          "fabric": "knit"
+        },
+        "source": "inferred",
+        "confidence": 0.94
+      },
+      "sizes": {
+        "S": {
+          "vertices": [
+            -152,
+            -300,
+            152,
+            -300,
+            180.5,
+            -219.25,
+            0,
+            -98.6,
+            -180.5,
+            -219.25,
+            133,
+            -205,
+            99.75,
+            -105.25,
+            -99.75,
+            -105.25,
+            -133,
+            -205,
+            0,
+            -276.25,
+            0,
+            -129
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 5,
+                "c2": 6,
+                "to": 3
+              },
+              {
+                "type": "cubic",
+                "c1": 7,
+                "c2": 8,
+                "to": 4
+              },
+              {
+                "type": "lines",
+                "to": [
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 9,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  10
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [
+            {
+              "vertex": 3,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 2,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 4,
+              "type": "v-slit"
+            }
+          ],
+          "annotations": []
+        },
+        "M": {
+          "vertices": [
+            -160,
+            -300,
+            160,
+            -300,
+            190,
+            -215,
+            0,
+            -88,
+            -190,
+            -215,
+            140,
+            -200,
+            105,
+            -95,
+            -105,
+            -95,
+            -140,
+            -200,
+            0,
+            -275,
+            0,
+            -120
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 5,
+                "c2": 6,
+                "to": 3
+              },
+              {
+                "type": "cubic",
+                "c1": 7,
+                "c2": 8,
+                "to": 4
+              },
+              {
+                "type": "lines",
+                "to": [
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 9,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  10
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [
+            {
+              "vertex": 3,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 2,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 4,
+              "type": "v-slit"
+            }
+          ],
+          "annotations": []
+        },
+        "L": {
+          "vertices": [
+            -168,
+            -300,
+            168,
+            -300,
+            199.5,
+            -210.75,
+            0,
+            -77.4,
+            -199.5,
+            -210.75,
+            147,
+            -195,
+            110.25,
+            -84.75,
+            -110.25,
+            -84.75,
+            -147,
+            -195,
+            0,
+            -273.75,
+            0,
+            -111
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 5,
+                "c2": 6,
+                "to": 3
+              },
+              {
+                "type": "cubic",
+                "c1": 7,
+                "c2": 8,
+                "to": 4
+              },
+              {
+                "type": "lines",
+                "to": [
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 9,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  10
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [
+            {
+              "vertex": 3,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 2,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 4,
+              "type": "v-slit"
+            }
+          ],
+          "annotations": []
+        }
+      }
+    },
+    {
+      "id": "sleeveR",
+      "name": "RIGHT SLEEVE",
+      "garment": "tee",
+      "classification": {
+        "group": "sleeve",
+        "role": "sleeve",
+        "attributes": {
+          "side": "right",
+          "region": "arm",
+          "layer": "shell",
+          "fabric": "knit"
+        },
+        "source": "inferred",
+        "confidence": 0.91
+      },
+      "sizes": {
+        "S": {
+          "vertices": [
+            448,
+            -300,
+            752,
+            -300,
+            780.5,
+            -219.25,
+            600,
+            -98.6,
+            419.5,
+            -219.25,
+            733,
+            -205,
+            699.75,
+            -105.25,
+            500.25,
+            -105.25,
+            467,
+            -205,
+            600,
+            -276.25,
+            600,
+            -129
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 5,
+                "c2": 6,
+                "to": 3
+              },
+              {
+                "type": "cubic",
+                "c1": 7,
+                "c2": 8,
+                "to": 4
+              },
+              {
+                "type": "lines",
+                "to": [
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 9,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  10
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [
+            {
+              "vertex": 3,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 2,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 4,
+              "type": "v-slit"
+            }
+          ],
+          "annotations": []
+        },
+        "M": {
+          "vertices": [
+            440,
+            -300,
+            760,
+            -300,
+            790,
+            -215,
+            600,
+            -88,
+            410,
+            -215,
+            740,
+            -200,
+            705,
+            -95,
+            495,
+            -95,
+            460,
+            -200,
+            600,
+            -275,
+            600,
+            -120
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 5,
+                "c2": 6,
+                "to": 3
+              },
+              {
+                "type": "cubic",
+                "c1": 7,
+                "c2": 8,
+                "to": 4
+              },
+              {
+                "type": "lines",
+                "to": [
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 9,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  10
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [
+            {
+              "vertex": 3,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 2,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 4,
+              "type": "v-slit"
+            }
+          ],
+          "annotations": []
+        },
+        "L": {
+          "vertices": [
+            432,
+            -300,
+            768,
+            -300,
+            799.5,
+            -210.75,
+            600,
+            -77.4,
+            400.5,
+            -210.75,
+            747,
+            -195,
+            710.25,
+            -84.75,
+            489.75,
+            -84.75,
+            453,
+            -195,
+            600,
+            -273.75,
+            600,
+            -111
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "type": "cubic",
+                "c1": 5,
+                "c2": 6,
+                "to": 3
+              },
+              {
+                "type": "cubic",
+                "c1": 7,
+                "c2": 8,
+                "to": 4
+              },
+              {
+                "type": "lines",
+                "to": [
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 9,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  10
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [
+            {
+              "vertex": 3,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 2,
+              "type": "v-slit"
+            },
+            {
+              "vertex": 4,
+              "type": "v-slit"
+            }
+          ],
+          "annotations": []
+        }
+      }
+    },
+    {
+      "id": "neckband",
+      "name": "NECKBAND",
+      "garment": "tee",
+      "classification": {
+        "group": "band",
+        "role": "neckband",
+        "attributes": {
+          "region": "neck",
+          "layer": "shell",
+          "fabric": "rib"
+        },
+        "source": "authored"
+      },
+      "sizes": {
+        "S": {
+          "vertices": [
+            105.25,
+            -400,
+            494.75,
+            -400,
+            494.75,
+            -357.25,
+            105.25,
+            -357.25,
+            148,
+            -379.1,
+            452,
+            -379.1
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2,
+                  3,
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 4,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  5
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [],
+          "annotations": []
+        },
+        "M": {
+          "vertices": [
+            95,
+            -400,
+            505,
+            -400,
+            505,
+            -355,
+            95,
+            -355,
+            140,
+            -378,
+            460,
+            -378
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2,
+                  3,
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 4,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  5
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [],
+          "annotations": []
+        },
+        "L": {
+          "vertices": [
+            84.75,
+            -400,
+            515.25,
+            -400,
+            515.25,
+            -352.75,
+            84.75,
+            -352.75,
+            132,
+            -376.9,
+            468,
+            -376.9
+          ],
+          "boundary": {
+            "start": 0,
+            "closed": true,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  1,
+                  2,
+                  3,
+                  0
+                ]
+              }
+            ]
+          },
+          "internalLines": [],
+          "internalCutouts": [],
+          "sewLines": [],
+          "stripeReferences": [],
+          "plaidReferences": [],
+          "gradeReferences": [],
+          "grainLine": {
+            "start": 4,
+            "closed": false,
+            "segments": [
+              {
+                "type": "lines",
+                "to": [
+                  5
+                ]
+              }
+            ]
+          },
+          "turnPoints": [],
+          "curvePoints": [],
+          "drillHoles": [],
+          "notches": [],
+          "annotations": []
+        }
+      }
+    }
+  ],
+  "sewing": [
+    {
+      "name": "Side seam, left",
+      "first": {
+        "piece": "front",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.2232,
+        "end": 0.4121
+      },
+      "second": {
+        "piece": "back",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 1,
+        "end": 0.8028,
+        "reversed": true
+      }
+    },
+    {
+      "name": "Side seam, right",
+      "first": {
+        "piece": "front",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.8111,
+        "end": 1
+      },
+      "second": {
+        "piece": "back",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.4303,
+        "end": 0.233,
+        "reversed": true
+      }
+    },
+    {
+      "name": "Shoulder seam, left",
+      "first": {
+        "piece": "front",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.5044,
+        "end": 0.5531
+      },
+      "second": {
+        "piece": "back",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.7078,
+        "end": 0.6569,
+        "reversed": true
+      }
+    },
+    {
+      "name": "Shoulder seam, right",
+      "first": {
+        "piece": "front",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.6701,
+        "end": 0.7188
+      },
+      "second": {
+        "piece": "back",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.5761,
+        "end": 0.5253,
+        "reversed": true
+      }
+    },
+    {
+      "name": "Left armhole, front",
+      "first": {
+        "piece": "front",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.4121,
+        "end": 0.5044
+      },
+      "second": {
+        "piece": "sleeveL",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.4231,
+        "end": 0.6651
+      }
+    },
+    {
+      "name": "Left armhole, back",
+      "first": {
+        "piece": "back",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.7078,
+        "end": 0.8028
+      },
+      "second": {
+        "piece": "sleeveL",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.6651,
+        "end": 0.907
+      }
+    },
+    {
+      "name": "Right armhole, front",
+      "first": {
+        "piece": "front",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.7188,
+        "end": 0.8111
+      },
+      "second": {
+        "piece": "sleeveR",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.6651,
+        "end": 0.907
+      }
+    },
+    {
+      "name": "Right armhole, back",
+      "first": {
+        "piece": "back",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.4303,
+        "end": 0.5253
+      },
+      "second": {
+        "piece": "sleeveR",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.4231,
+        "end": 0.6651
+      }
+    },
+    {
+      "name": "Left underarm seam",
+      "first": {
+        "piece": "sleeveL",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.3301,
+        "end": 0.4231
+      },
+      "second": {
+        "piece": "sleeveL",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 1,
+        "end": 0.907,
+        "reversed": true
+      }
+    },
+    {
+      "name": "Right underarm seam",
+      "first": {
+        "piece": "sleeveR",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.3301,
+        "end": 0.4231
+      },
+      "second": {
+        "piece": "sleeveR",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 1,
+        "end": 0.907,
+        "reversed": true
+      }
+    },
+    {
+      "name": "Neckband, front",
+      "first": {
+        "piece": "front",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.5531,
+        "end": 0.6701
+      },
+      "second": {
+        "piece": "neckband",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0,
+        "end": 0.2712
+      },
+      "source": "inferred",
+      "confidence": 0.81
+    },
+    {
+      "name": "Neckband, back",
+      "first": {
+        "piece": "back",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.5761,
+        "end": 0.6569
+      },
+      "second": {
+        "piece": "neckband",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.2712,
+        "end": 0.4505
+      },
+      "source": "inferred",
+      "confidence": 0.81
+    },
+    {
+      "name": "Neckband ends",
+      "first": {
+        "piece": "neckband",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0.4505,
+        "end": 0.5
+      },
+      "second": {
+        "piece": "neckband",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 1,
+        "end": 0.9505,
+        "reversed": true
+      }
+    }
+  ],
+  "topstitching": [
+    {
+      "name": "Front, hem",
+      "target": {
+        "piece": "front",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0,
+        "end": 0.2232
+      },
+      "offset": 20,
+      "style": "twin"
+    },
+    {
+      "name": "Back, hem",
+      "target": {
+        "piece": "back",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0,
+        "end": 0.233
+      },
+      "offset": 20,
+      "style": "twin"
+    },
+    {
+      "name": "Left sleeve, hem",
+      "target": {
+        "piece": "sleeveL",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0,
+        "end": 0.3301
+      },
+      "offset": 20,
+      "style": "twin"
+    },
+    {
+      "name": "Right sleeve, hem",
+      "target": {
+        "piece": "sleeveR",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0,
+        "end": 0.3301
+      },
+      "offset": 20,
+      "style": "twin"
+    },
+    {
+      "name": "Neckband edge",
+      "target": {
+        "piece": "neckband",
+        "contour": {
+          "property": "boundary"
+        },
+        "start": 0,
+        "end": 0.4505
+      },
+      "offset": 6,
+      "style": "single"
+    }
+  ],
+  "topstitchStyles": [
+    {
+      "id": "single",
+      "name": "Single needle"
+    },
+    {
+      "id": "twin",
+      "name": "Twin needle"
+    }
+  ]
+}
