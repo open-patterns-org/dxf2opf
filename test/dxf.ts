@@ -102,5 +102,6 @@ describe('decodeDxf', () => {
     expect(decodeDxf(new TextEncoder().encode('Rücken'))).toBe('Rücken');
     expect(decodeDxf(bytes('$DWGCODEPAGE\r\n  3\r\nANSI_949\r\n', 0xbe, 0xd5))).toMatch(/앞$/);
     expect(decodeDxf(bytes('R', 0xfc, 0x63, 0x6b))).toBe('Rück');
+    expect(decodeDxf(bytes('5', 0x80, 0x92, 0x9f))).toBe('5€’Ÿ');
   });
 });

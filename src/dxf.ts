@@ -87,12 +87,23 @@ const BINARY_SENTINEL = 'AutoCAD Binary DXF';
 /** Code pages of $DWGCODEPAGE whose TextDecoder label is not `windows-<number>`. */
 const CODE_PAGES: { [page: string]: string } = { 932: 'shift_jis', 936: 'gbk', 949: 'euc-kr', 950: 'big5' };
 
+/**
+ * The characters of the bytes 80 to 9F in Windows-1252, such as € and ’. Node 20 and 22 decode them
+ * as control characters.
+ */
+const BYTES_80_TO_9F = '€\x81‚ƒ„…†‡ˆ‰Š‹Œ\x8dŽ\x8f\x90‘’“”•–—˜™š›œ\x9džŸ';
+
+function decodeWindows1252(bytes: Uint8Array): string {
+  const text = new TextDecoder('windows-1252').decode(bytes);
+  return text.replace(/[\x80-\x9f]/g, (c) => BYTES_80_TO_9F[c.charCodeAt(0) - 0x80]);
+}
+
 /** Decodes a file: UTF-8 when it is valid UTF-8, else the code page the file declares, else Windows-1252. */
 export function decodeDxf(bytes: Uint8Array): string {
   try {
     return new TextDecoder('utf-8', { fatal: true }).decode(bytes);
   } catch {
-    const latin = new TextDecoder('windows-1252').decode(bytes);
+    const latin = decodeWindows1252(bytes);
     const page = /\$DWGCODEPAGE\s+3\s+ANSI_(\d+)/i.exec(latin)?.[1];
     if (!page || page === '1252') return latin;
     try {

@@ -1,6 +1,6 @@
 {
   "name": "@open-patterns/dxf2opf",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Convert ASTM D6673 / AAMA-292 DXF garment patterns to the Open Pattern Format (OPF)",
   "type": "module",
   "main": "dist/index.js",
